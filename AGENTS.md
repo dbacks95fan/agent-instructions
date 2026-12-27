@@ -79,7 +79,7 @@ Every document has two sections, in this order:
 
 Keep both as concise as possible. Cut filler and repetition; don't restate the summary in the details, and link to existing material instead of copying it.
 
-When you change any text file, including agent-only files, don't just add to it. Check the whole file and, in the same change, remove or correct anything outdated, contradicted, or replaced. Leave historical records, such as past changelog entries, as they are.
+Whenever you add to or change a text file, including agent-only files, remove old and outdated information from that file as part of the same change. Check the whole file, not just the lines you touched. Leave historical records, such as past changelog entries, as they are.
 
 ## 4. Testing
 
