@@ -68,6 +68,17 @@ Applies to every file that isn't prose — source code, scripts, JSON, XML, YAML
 
 For a type not listed, use its official or most widely used formatter and linter. If there's no clear standard, ask.
 
+**Documentation**
+
+Applies to all documentation, instructions, README files, other Markdown files, and reference material. Files written only for agents (`AGENTS.md`, `CLAUDE.md`, skills, prompts) are exempt.
+
+Every document has two sections, in this order:
+
+1. **Executive summary** — for people. Directly under the title, in plain language, short enough to read in a minute: what this is, why it matters, and anything the reader needs to do or decide. It must make sense on its own.
+2. **Agent details** — for AI agents, and people who want more. Exact commands, paths, settings, constraints, and edge cases.
+
+Keep both as concise as possible. Cut filler and repetition; don't restate the summary in the details, and link to existing material instead of copying it.
+
 ## 4. Testing
 
 - Every behavior change ships with tests that exercise it, including the edge and failure cases it is meant to handle.
